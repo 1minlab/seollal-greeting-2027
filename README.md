@@ -14,8 +14,8 @@
 - **하단 자연 연결 링크 4개**
   - 연말정산 간이 계산기 — <https://1minlab.github.io/yearend-tax-calc/>
   - 9급 O/X 암기 퀴즈 — <https://1minlab.github.io/civil-ox-quiz/>
-  - 크몽 8호 「직장인 연말정산 세액공제 치트시트 PDF 2종」 — <https://kmong.com/gig/961568>
-  - 크몽 9호 「2027 올인원 가계부 생활비 습관 엑셀 세트」 — <https://kmong.com/gig/1006689>
+  - 크몽 8호 「직장인 연말정산 세액공제 치트시트 PDF 2종」 — <https://kmong.com/self-marketing/961568/j9PqBYVgxt>
+  - 크몽 9호 「2027 올인원 가계부 생활비 습관 엑셀 세트」 — <https://kmong.com/self-marketing/1006689/qEWNgo1c9G>
 - 접근성: 칩 `aria-pressed`, 덕담 `aria-live="polite"`, 터치 대상 44px 이상, 포커스 링, `prefers-reduced-motion` 대응.
 
 ## 폴더 구성
